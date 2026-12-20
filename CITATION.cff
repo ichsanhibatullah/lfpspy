@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use lfpspy in your work, please cite it as below."
+title: "lfpspy: low-frequency passive seismic processing in Python"
+authors:
+  - family-names: Hibatullah
+    given-names: Ichsan
+version: 2.0.0
+license: MIT
+repository-code: "https://github.com/ichsanhibatullah/lfpspy"
+keywords: [passive seismic, LFPS, spectral ratio, PSD, polarization]
